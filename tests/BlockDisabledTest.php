@@ -137,6 +137,29 @@ final class BlockDisabledTest extends TestCase
 		}
 	}
 
+	public static function earlierNotifications(): array
+	{
+		return [
+			'warning' => ['warning', 1],
+			'error' => ['error', 1],
+			'notice' => ['notice', 2],
+		];
+	}
+
+	/**
+	 * @dataProvider earlierNotifications
+	 */
+	public function test_disabled_notification_skipped_after_warning_or_error(string $type, int $expected_count): void
+	{
+		$renderer = $this->renderer('v2');
+		$renderer->initialize([], [], false);
+		$renderer->set_disabled();
+		$renderer->add_notification('Earlier', $type);
+
+		self::assertTrue($renderer->is_disabled());
+		self::assertCount($expected_count, $renderer->notifications());
+	}
+
 	public static function disableFields(): array
 	{
 		return [

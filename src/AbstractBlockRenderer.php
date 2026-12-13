@@ -130,6 +130,11 @@ abstract class AbstractBlockRenderer
 	protected bool $disabled_notification_added = false;
 
 	/**
+	 * Custom warning text shown instead of the default disabled message.
+	 */
+	protected string $disabled_message = '';
+
+	/**
 	 * Compiled css that gets injected.
 	 */
 	protected string $compiled_css = '';
@@ -788,18 +793,37 @@ abstract class AbstractBlockRenderer
 	}
 
 	/**
+	 * Check if a warning or error notification was already added.
+	 *
+	 * @return bool
+	 */
+	protected function has_warning_or_error(): bool
+	{
+		foreach (self::$notifications as $notification) {
+			if (in_array($notification['type'], ['warning', 'error'], true)) {
+				return true;
+			}
+		}
+
+		return false;
+	}
+
+	/**
 	 * Check if the block is disabled for frontend rendering.
 	 *
 	 * Disabled blocks remain visible in editor previews. Adds the disabled
-	 * warning once per render, including when set_disabled() is used.
+	 * warning once per render, including when set_disabled() is used, unless
+	 * a warning or error notification was already added.
 	 *
 	 * @api
 	 * @return bool
 	 */
 	public function is_disabled(): bool
 	{
-		if ($this->block_disabled && !$this->disabled_notification_added) {
-			$message = __('This block is disabled and thus not visible on the frontend.', 'bulldozer');
+		if ($this->block_disabled && !$this->disabled_notification_added && !$this->has_warning_or_error()) {
+			$message = '' !== $this->disabled_message
+				? $this->disabled_message
+				: __('This block is disabled and thus not visible on the frontend.', 'bulldozer');
 			$this->add_notification($message, 'warning');
 			$this->disabled_notification_added = true;
 		}
@@ -925,9 +949,11 @@ abstract class AbstractBlockRenderer
 	 *
 	 * Sets the internal flag indicating the block is disabled so that subsequent
 	 * rendering logic can treat this block as inactive or skip its output.
+	 * An optional message replaces the default warning added by is_disabled().
 	 *
 	 * @since 5.5.1
 	 * @api
+	 * @param string $message optional custom warning text, translatable
 	 * @return void
 	 *
 	 * @example
@@ -935,16 +961,17 @@ abstract class AbstractBlockRenderer
 	 * public function block_context($context): array
 	 *  if (empty($this->get_field('gallery'))) {
 	 *      $this->add_notification(__('Add images to the slider', 'wp-lemon-child'), 'warning');
-	 *      $this->set_disabled();
+	 *      $this->set_disabled(__('Add images to the slider', 'wp-lemon-child'));
 	 *      return $context;
 	 *  }
 	 *  return $context;
 	 * }
 	 * ```
 	 */
-	public function set_disabled()
+	public function set_disabled(string $message = '')
 	{
 		$this->block_disabled = true;
+		$this->disabled_message = $message;
 	}
 
 	/**

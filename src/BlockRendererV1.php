@@ -67,6 +67,7 @@ abstract class BlockRendererV1 extends AbstractBlockRenderer
 	{
 		$this->block_disabled = false;
 		$this->disabled_notification_added = false;
+		$this->disabled_message = '';
 		$this->fields = [];
 		$this->context = [];
 		self::$notifications = [];
