@@ -1,5 +1,17 @@
 # Changelog
 
+## [5.15.0](https://github.com/Levdbas/Bulldozer/compare/5.14.1...5.15.0) (2026-12-13)
+
+
+### ⛰️ Features
+
+* better disable block function ([33ed8c5](https://github.com/Levdbas/Bulldozer/commit/33ed8c5045a508645564c5f9de447a9b31e9182f))
+
+
+### ⚙️ Miscellaneous Tasks
+
+* pin Studio-Lemon/workflows to v1 ([#8](https://github.com/Levdbas/Bulldozer/issues/8)) ([119ba11](https://github.com/Levdbas/Bulldozer/commit/119ba11f0953c05805ebaa2e14623cc53fb92358))
+
 ## [5.14.1](https://github.com/Levdbas/Bulldozer/compare/5.14.0...5.14.1) (2026-11-18)
 
 
