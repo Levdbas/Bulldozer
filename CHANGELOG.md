@@ -1,5 +1,19 @@
 # Changelog
 
+## [5.15.1](https://github.com/Levdbas/Bulldozer/compare/5.15.0...5.15.1) (2026-12-13)
+
+
+### ⚙️ Miscellaneous Tasks
+
+* **deps-dev:** bump the composer-minor group with 4 updates ([#17](https://github.com/Levdbas/Bulldozer/issues/17)) ([b13a6fe](https://github.com/Levdbas/Bulldozer/commit/b13a6fead9a9b53e1c9da7c14dcdb723bc47c8b8))
+* **deps:** bump actions/checkout from 6.1.0 to 7.0.1 ([#13](https://github.com/Levdbas/Bulldozer/issues/13)) ([2aa623b](https://github.com/Levdbas/Bulldozer/commit/2aa623be623f6c4d0af451d58ace3deca7a8f855))
+* **deps:** bump actions/setup-node from 6.5.0 to 7.2.0 ([#14](https://github.com/Levdbas/Bulldozer/issues/14)) ([a277fb9](https://github.com/Levdbas/Bulldozer/commit/a277fb981e8cd4feca49fae102eb910643665cf6))
+* **deps:** bump react from 18.3.1 to 19.3.1 ([#18](https://github.com/Levdbas/Bulldozer/issues/18)) ([3c1f4e0](https://github.com/Levdbas/Bulldozer/commit/3c1f4e007291228d3fe76cb4a30417e8391084ef))
+* **deps:** update docusaurus and react dependencies to latest versions ([93f8103](https://github.com/Levdbas/Bulldozer/commit/93f81034865e69c8f75ab07787c4cf141282bb3b))
+* pin actions to commit SHAs (S12) ([#11](https://github.com/Levdbas/Bulldozer/issues/11)) ([e718ad7](https://github.com/Levdbas/Bulldozer/commit/e718ad704dc6a21ff6fa08b717a06e0b1293c06e))
+* raise PHP minimum to 8.3 and Node to 22.11, add Dependabot (C18, C20, C21) ([#12](https://github.com/Levdbas/Bulldozer/issues/12)) ([8f9592b](https://github.com/Levdbas/Bulldozer/commit/8f9592ba0726c90b3dbd430b8f9d5c48064c4a48))
+* update GitHub Pages actions to fix docs deploy ([788da04](https://github.com/Levdbas/Bulldozer/commit/788da04a7e7eef075253f01e0c21764ca98e3958))
+
 ## [5.15.0](https://github.com/Levdbas/Bulldozer/compare/5.14.1...5.15.0) (2026-12-13)
 
 
