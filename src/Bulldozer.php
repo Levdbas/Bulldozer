@@ -246,9 +246,9 @@ class Bulldozer
 			return;
 		}
 
-		if (version_compare(phpversion(), '8.0.2', '<') && !is_admin()) {
+		if (version_compare(phpversion(), '8.3', '<') && !is_admin()) {
 			// phpcs:ignore
-			trigger_error('Bulldozer requires PHP 8.0.2 or greater. You have ' . phpversion(), E_USER_ERROR);
+			trigger_error('Bulldozer requires PHP 8.3 or greater. You have ' . phpversion(), E_USER_ERROR);
 		}
 
 		// check if the installed Twig version is supported

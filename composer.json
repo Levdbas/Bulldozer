@@ -13,7 +13,7 @@
   "minimum-stability": "dev",
   "prefer-stable": true,
   "require": {
-    "php": ">=8.2.0",
+    "php": ">=8.3.0",
     "composer/installers": "^1.0 || ^2.0",
     "symfony/finder": "^7.0",
     "stoutlogic/acf-builder": "^1.12",
@@ -60,7 +60,7 @@
     "lint:fix": "@php ./vendor/bin/phpcbf --standard=phpcs.xml.dist --extensions=php --colors -s -p -v ./",
     "lint": "@php ./vendor/bin/phpcs --standard=phpcs.xml.dist --extensions=php --colors -s -p -v ./",
     "test": "@php ./vendor/bin/phpunit",
-    "sniffer:php8": "@php ./vendor/bin/phpcs -p ./includes --standard=vendor/phpcompatibility/php-compatibility/PHPCompatibility --runtime-set testVersion 8.1",
+    "sniffer:php8": "@php ./vendor/bin/phpcs -p ./includes --standard=vendor/phpcompatibility/php-compatibility/PHPCompatibility --runtime-set testVersion 8.3-",
     "docs:classes": "vendor/bin/teak generate:class-reference ./src/ --output ./docs/reference",
     "docs:filters": "vendor/bin/teak generate:hook-reference ./src/ --output ./docs/hooks --hook_type=filter",
     "docs:actions": "vendor/bin/teak generate:hook-reference ./src/ --output ./docs/hooks --hook_type=action",
