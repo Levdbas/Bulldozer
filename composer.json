@@ -51,7 +51,7 @@
     "yoast/wp-test-utils": "^1.2",
     "phpcompatibility/php-compatibility": "^9",
     "timber/teak": "^1.2",
-    "automattic/wordbless": "^0.4.2"
+    "automattic/wordbless": "^0.4.2 || ^0.6.0"
   },
   "scripts": {
     "post-install-cmd": "WorDBless\\Composer\\InstallDropin::copy",
