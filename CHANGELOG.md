@@ -1,5 +1,15 @@
 # Changelog
 
+## [5.15.2](https://github.com/Levdbas/Bulldozer/compare/5.15.1...5.15.2) (2026-12-21)
+
+
+### ⚙️ Miscellaneous Tasks
+
+* **deps-dev:** bump typescript from 5.9.3 to 7.1.2 ([#22](https://github.com/Levdbas/Bulldozer/issues/22)) ([a6a76d0](https://github.com/Levdbas/Bulldozer/commit/a6a76d00cddec4ee6381f7e45cd38f5041192b6b))
+* **deps-dev:** bump wpackagist-plugin/advanced-custom-fields ([#23](https://github.com/Levdbas/Bulldozer/issues/23)) ([ffaf448](https://github.com/Levdbas/Bulldozer/commit/ffaf448809c171e26606212583f76550f3d2c0ea))
+* **deps:** bump actions/upload-pages-artifact ([#20](https://github.com/Levdbas/Bulldozer/issues/20)) ([e0b62f5](https://github.com/Levdbas/Bulldozer/commit/e0b62f5e131fabd282ba34837d4742b78bcfff56))
+* **deps:** bump the composer-minor group with 2 updates ([#21](https://github.com/Levdbas/Bulldozer/issues/21)) ([fe65ffe](https://github.com/Levdbas/Bulldozer/commit/fe65ffe338c5afe046ae3901099d998db7672590))
+
 ## [5.15.1](https://github.com/Levdbas/Bulldozer/compare/5.15.0...5.15.1) (2026-12-13)
 
 
