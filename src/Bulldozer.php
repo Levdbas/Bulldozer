@@ -21,7 +21,7 @@ class Bulldozer
 	/**
 	 * Current Bulldozer version.
 	 */
-	public const VERSION = '5.15.1'; // x-release-please-version
+	public const VERSION = '5.15.2'; // x-release-please-version
 
 	/**
 	 * Active theme object.
