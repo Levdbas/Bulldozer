@@ -29,11 +29,12 @@
   },
   "repositories": [
     {
+      "name": "wp-composer",
       "type": "composer",
-      "url": "https://wpackagist.org",
+      "url": "https://repo.wp-packages.org",
       "only": [
-        "wpackagist-plugin/*",
-        "wpackagist-theme/*"
+        "wp-plugin/*",
+        "wp-theme/*"
       ]
     }
   ],
@@ -47,7 +48,7 @@
     "brain/monkey": "^2",
     "oscarotero/env": "^2.1",
     "roots/wp-config": "1.0.0",
-    "wpackagist-plugin/advanced-custom-fields": "^6.0",
+    "wp-plugin/advanced-custom-fields": "^6.0",
     "yoast/wp-test-utils": "^1.2",
     "phpcompatibility/php-compatibility": "^9",
     "timber/teak": "^1.2",
